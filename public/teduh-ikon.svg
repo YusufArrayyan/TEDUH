@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Ikon teduh</title>
+  <desc id="desc">Monogram T berwarna teal dengan sebuah titik kuning sebagai penanda arah.</desc>
+  <g transform="translate(0 -5)">
+    <path fill="#2F7F79" d="M18 42C35 30 56 25 78 26l10 1c6 1 9 6 8 11s-5 8-11 7l-9-1c-6 0-9 3-9 9v17c0 11 6 21 14 27 5 4 5 11 0 14-4 3-9 1-14-2C54 99 47 86 47 70V53c0-4-3-6-7-5-6 2-10 5-14 7-5 3-11 0-12-5-1-3 1-6 4-8Z"/>
+    <circle fill="#E9B949" cx="103" cy="77" r="9"/>
+  </g>
+</svg>

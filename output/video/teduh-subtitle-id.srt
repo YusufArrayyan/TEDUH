@@ -1,0 +1,93 @@
+1
+00:00:00,000 --> 00:00:04,319
+Teduh adalah demo ruang cerita untuk
+mahasiswa.
+
+2
+00:00:04,319 --> 00:00:11,118
+Dari halaman pembuka, kamu bisa melihat
+batas layanan, mencoba pendaftaran
+
+3
+00:00:11,118 --> 00:00:16,080
+dengan alamat contoh, lalu memilih izin
+satu per satu.
+
+4
+00:00:16,520 --> 00:00:20,399
+Di ruang cerita, pilih satu contoh
+situasi.
+
+5
+00:00:20,399 --> 00:00:24,549
+Sistem memperagakan balasan pendengar
+pertama.
+
+6
+00:00:24,549 --> 00:00:31,134
+Untuk skenario yang memerlukan dukungan,
+pilihan berbicara dengan manusia
+
+7
+00:00:31,134 --> 00:00:34,472
+muncul dan penandaan dapat dikoreksi.
+
+8
+00:00:34,920 --> 00:00:41,524
+Buka pilihan dukungan untuk melihat
+konselor kampus, teman tepercaya, atau
+
+9
+00:00:41,524 --> 00:00:43,576
+layanan di luar kampus.
+
+10
+00:00:43,576 --> 00:00:50,001
+Kamu bisa mengubah draf pesan atau
+meninjau ringkasan sebelum menyetujui
+
+11
+00:00:50,001 --> 00:00:51,697
+langkah berikutnya.
+
+12
+00:00:51,697 --> 00:00:53,928
+Demo tidak mengirim data.
+
+13
+00:00:54,360 --> 00:01:01,042
+Pada skenario bantuan segera, percakapan
+berhenti dan layar fokus pada pilihan
+
+14
+00:01:01,042 --> 00:01:01,814
+tindakan.
+
+15
+00:01:01,814 --> 00:01:08,496
+Tombol memperagakan jalur bantuan tanpa
+membuat panggilan atau mengirim pesan.
+
+16
+00:01:08,960 --> 00:01:15,174
+Pertanyaan tindak lanjut diperagakan pada
+hari ketiga dan keempat belas.
+
+17
+00:01:15,174 --> 00:01:21,646
+Halaman privasi menyimpan pilihan selama
+tab terbuka dan menyediakan ekspor
+
+18
+00:01:21,646 --> 00:01:23,113
+serta hapus data.
+
+19
+00:01:23,113 --> 00:01:28,378
+Desain dalam PRD Teduh menghubungkan
+pengguna dengan manusia.
+
+20
+00:01:28,378 --> 00:01:34,160
+PRD belum menentukan integrasi dengan
+perangkat Internet of Things.

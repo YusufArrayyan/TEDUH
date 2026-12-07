@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: teduh
+    runtime: static
+    buildCommand: npm run check
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer

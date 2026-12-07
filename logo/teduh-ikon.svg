@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Ikon Teduh</title>
+  <desc id="desc">Dua orang di bawah naungan dua lengkung berwarna teal.</desc>
+  <g fill="#2F7F79">
+    <path d="M14 90C21 59 40 36 65 27c4-1.5 7.5-1.7 11-1 2 .4 2.4 2.7.6 3.8C54 43 39 63 38 84c-.4 9-5.5 15-13.5 15C17 99 12.7 95.7 14 90Z"/>
+    <path d="M114 90c-4.6-23-15.8-42-32-52.2-2.1-1.3-4-1.2-5.8.2l-6.7 5.6c-1.7 1.4-1.7 4.2.1 5.6C82.5 59 89.1 71 90 85c.5 8.8 5.9 14 13.7 14 7.1 0 11.4-3.7 10.3-9Z"/>
+    <path d="M41.5 96a10 10 0 0 1 10-10h1a10 10 0 0 1 10 10v1a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2Z M65.5 96a10 10 0 0 1 10-10h1a10 10 0 0 1 10 10v1a2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2Z"/>
+  </g>
+  <g fill="#E9B949">
+    <circle cx="52" cy="75" r="6.4"/>
+    <circle cx="76" cy="75" r="6.4"/>
+  </g>
+</svg>
